@@ -1,0 +1,65 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001780 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-785378984_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-785941763_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-786071018_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-786879416_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-788220278_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-790009715_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-790027620_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-790585092_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-790940857_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-791865124_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-792629775_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-792686600_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-793340788_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-793463644_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-794083001_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-794202009_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-794875503_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-794964451_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-795660198_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-795771997_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-783878040_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-784057573_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-774328450_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-783110306_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001780/sub-409828/sub-409828_ses-783251261_ophys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 25)
+Registered 25 of 25 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001780 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 0
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/001780/001780/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001780/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)

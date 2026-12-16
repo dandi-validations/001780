@@ -1,0 +1,57 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-16 02:37:40,650 [    INFO] Validating 25 files
+2026-12-16 02:39:07,176 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:39:10,450 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:39:11,238 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:39:11,675 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:39:13,240 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:39:13,389 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:39:14,132 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:39:16,976 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:40:29,498 [    INFO] [1/25] sub-409828/sub-409828_ses-791865124_ophys.nwb: 6 issues
+2026-12-16 02:40:34,071 [    INFO] [2/25] sub-409828/sub-409828_ses-794083001_ophys.nwb: 6 issues
+2026-12-16 02:40:37,300 [    INFO] [3/25] sub-409828/sub-409828_ses-774328450_ophys.nwb: 6 issues
+2026-12-16 02:40:43,166 [    INFO] [4/25] sub-409828/sub-409828_ses-790009715_ophys.nwb: 6 issues
+2026-12-16 02:40:43,306 [    INFO] [5/25] sub-409828/sub-409828_ses-783251261_ophys.nwb: 6 issues
+2026-12-16 02:40:43,488 [    INFO] [6/25] sub-409828/sub-409828_ses-793340788_ophys.nwb: 6 issues
+2026-12-16 02:40:44,274 [    INFO] [7/25] sub-409828/sub-409828_ses-790585092_ophys.nwb: 6 issues
+2026-12-16 02:40:44,871 [    INFO] [8/25] sub-409828/sub-409828_ses-785378984_ophys.nwb: 6 issues
+2026-12-16 02:43:00,643 [    INFO] [9/25] sub-409828/sub-409828_ses-792686600_ophys.nwb: 6 issues
+2026-12-16 02:43:24,763 [    INFO] [10/25] sub-409828/sub-409828_ses-794202009_ophys.nwb: 6 issues
+2026-12-16 02:43:26,614 [    INFO] [11/25] sub-409828/sub-409828_ses-795771997_ophys.nwb: 6 issues
+2026-12-16 02:43:27,803 [    INFO] [12/25] sub-409828/sub-409828_ses-793463644_ophys.nwb: 6 issues
+2026-12-16 02:43:29,539 [    INFO] [13/25] sub-409828/sub-409828_ses-795660198_ophys.nwb: 6 issues
+2026-12-16 02:43:32,563 [    INFO] [14/25] sub-409828/sub-409828_ses-784057573_ophys.nwb: 6 issues
+2026-12-16 02:43:33,061 [    INFO] [15/25] sub-409828/sub-409828_ses-790027620_ophys.nwb: 6 issues
+2026-12-16 02:43:40,917 [    INFO] [16/25] sub-409828/sub-409828_ses-786879416_ophys.nwb: 6 issues
+2026-12-16 02:45:35,949 [    INFO] [17/25] sub-409828/sub-409828_ses-783878040_ophys.nwb: 6 issues
+2026-12-16 02:46:08,454 [    INFO] [18/25] sub-409828/sub-409828_ses-790940857_ophys.nwb: 6 issues
+2026-12-16 02:46:10,784 [    INFO] [19/25] sub-409828/sub-409828_ses-788220278_ophys.nwb: 6 issues
+2026-12-16 02:46:12,682 [    INFO] [20/25] sub-409828/sub-409828_ses-794964451_ophys.nwb: 6 issues
+2026-12-16 02:46:13,118 [    INFO] [21/25] sub-409828/sub-409828_ses-785941763_ophys.nwb: 6 issues
+2026-12-16 02:46:13,305 [    INFO] [22/25] sub-409828/sub-409828_ses-786071018_ophys.nwb: 6 issues
+2026-12-16 02:46:14,936 [    INFO] [23/25] sub-409828/sub-409828_ses-794875503_ophys.nwb: 6 issues
+2026-12-16 02:46:19,677 [    INFO] [24/25] sub-409828/sub-409828_ses-783110306_ophys.nwb: 6 issues
+2026-12-16 02:48:02,451 [    INFO] [25/25] sub-409828/sub-409828_ses-792629775_ophys.nwb: 6 issues
+2026-12-16 02:48:03,911 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 175
+By severity:
+  WARNING: 150
+  INFO: 25
+By validator:
+  nwbinspector: 150
+  dandi: 25
+By standard:
+  N/A: 150
+  DANDI-LAYOUT: 25
+2026-12-16 02:48:03,912 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.37.38Z-4050.log
+2026-12-16 02:48:04,718 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.48.04Z-12048.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
